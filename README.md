@@ -1,7 +1,7 @@
 # Quizzical
 A collection of 8 brain games developed by Chopixx Studios.
 
-## Launch Quizzical
+## How to install, and launch Quizzical
 
 1. Save the latest release from https://github.com/Chopixx/Quizzical/releases somewhere on your computer.
 2. Open the file in a modern web browser (for example, double-click it or use the browser's **Open File** option).
