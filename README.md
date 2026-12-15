@@ -14,7 +14,7 @@ A collection of 8 brain games developed by Chopixx Studios.
 
 ## Launch Quizzical
 
-1. Save `Quizzical-v0.9.0-alpha.html` somewhere on your computer.
+1. Save Latest Release somewhere on your computer.
 2. Open the file in a modern web browser (for example, double-click it or use the browser's **Open File** option).
 3. The first visit shows the How to Play tour. Use **Continue**, **Previous**, or **Close**; reopen it anytime with **How to Play**.
 
@@ -29,10 +29,6 @@ A collection of 8 brain games developed by Chopixx Studios.
 ## Saving and progress
 
 Quizzical saves settings, quiz content, and supported game edits in this browser's local storage on this device. Browser storage is separate for each browser and may be cleared by browser settings. Some scores are kept as local personal bests. The HTML file itself does not upload progress to an online account.
-
-## Version and changelog
-
-**v1.0.0-release** — Initial github release. This release includes the seven-step How to Play tour and About section. Earlier release notes are available in the app through **What's New?**.
 
 ## Credits
 
