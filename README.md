@@ -1,6 +1,12 @@
 # Quizzical
 A collection of 8 brain games developed by Chopixx Studios.
 
+## Launch Quizzical
+
+1. Save the latest release from https://github.com/Chopixx/Quizzical/releases somewhere on your computer.
+2. Open the file in a modern web browser (for example, double-click it or use the browser's **Open File** option).
+3. The first visit shows the How to Play tour. Use **Continue**, **Previous**, or **Close**; reopen it anytime with **How to Play**.
+
 ## The games
 
 - **Quiz** — Answer knowledge questions and play a quiz challenge.
@@ -11,12 +17,6 @@ A collection of 8 brain games developed by Chopixx Studios.
 - **Word Scramble** — Unscramble words and check your answers.
 - **Number Rush** — Solve as many quick-fire arithmetic questions as possible in 60 seconds.
 - **Sudoku** — Complete a 9×9 number puzzle using the on-screen number controls.
-
-## Launch Quizzical
-
-1. Save from https://github.com/Chopixx/Quizzical/releases somewhere on your computer.
-2. Open the file in a modern web browser (for example, double-click it or use the browser's **Open File** option).
-3. The first visit shows the How to Play tour. Use **Continue**, **Previous**, or **Close**; reopen it anytime with **How to Play**.
 
 ## Menus and controls
 
