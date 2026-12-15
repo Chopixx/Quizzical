@@ -1,15 +1,6 @@
 # Quizzical
 A collection of 8 brain games developed by Chopixx Studios.
 
-
-
-
-# Quizzical
-
-**By Chopixx Studios** · Current version: **v1.0.0-release**
-
-Quizzical is a self-contained collection of eight brain games. It runs from one HTML file and does not need an installer or an internet connection.
-
 ## The games
 
 - **Quiz** — Answer knowledge questions and play a quiz challenge.
