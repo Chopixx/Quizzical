@@ -14,7 +14,7 @@ A collection of 8 brain games developed by Chopixx Studios.
 
 ## Launch Quizzical
 
-1. Save Latest Release somewhere on your computer.
+1. Save from https://github.com/Chopixx/Quizzical/releases somewhere on your computer.
 2. Open the file in a modern web browser (for example, double-click it or use the browser's **Open File** option).
 3. The first visit shows the How to Play tour. Use **Continue**, **Previous**, or **Close**; reopen it anytime with **How to Play**.
 
