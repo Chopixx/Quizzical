@@ -7,7 +7,7 @@ A collection of 8 brain games developed by Chopixx Studios.
 2. Open the file in a modern web browser (for example, double-click it or use the browser's **Open File** option).
 3. The first visit shows the How to Play tour. Use **Continue**, **Previous**, or **Close**; reopen it anytime with **How to Play**.
 
-You may also visit: [The official Quizzical website]https://chopixx.github.io/Quizzical/ to save space.
+You may also visit the official website to save space: https://chopixx.github.io/Quizzical/
 
 ## The games
 
